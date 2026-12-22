@@ -1,0 +1,12 @@
+{
+  "name": "ইউনিয়ন সেবা - টেপামধুপুর",
+  "short_name": "ইউনিয়ন সেবা",
+  "lang": "bn",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F2F5F2",
+  "theme_color": "#0B8043",
+  "description": "টেপামধুপুর ইউনিয়নের ডিজিটাল সেবা (ডেমো)",
+  "icons": []
+}
