@@ -6,7 +6,7 @@
 - supabase-config.js: Supabase URL + anon key config (খালি placeholder)
 - supabase/schema.sql: JSON data store table
 - Admin 12 management sections + Chairman/ONSS settings; add/edit/delete; localStorage persistence
-- Excel voter import (SheetJS CDN), polling center ward mapping, voter ON/OFF toggle
+- Excel (.xlsx/.xls/.csv) voter import only (SheetJS CDN); JSON upload is not used. Expected columns: Name/Ward/Serial or Bangla নাম/ওয়ার্ড/সিরিয়াল. Polling center auto-mapping and voter ON/OFF toggle.
 - Empty state: “এখনো কোনো তথ্য যোগ করা হয়নি” and “অ্যাডমিন থেকে যোগ করুন”
 - No prefilled sample records / fake data
 
@@ -25,3 +25,4 @@ Extract ZIP, upload all root files and `supabase/` folder to repository root. Se
 - Supabase table policy here is a starter policy, not production-grade role/ward isolation. For public production deployment, implement Supabase Auth, admin/member roles, ward-level RLS, server-side validation and secure voter data permissions first.
 - UI stores and edits configurable content locally; full multi-user Supabase load/merge, Auth-based role assignment, Excel allowance-list importer, image upload to Supabase Storage, multi-option live voting chart and "one vote per mobile" server enforcement need further integration. Image fields currently accept text/links; do not treat as secure upload.
 - Voter import expects columns Name/Ward/Serial or Bangla নাম/ওয়ার্ড/সিরিয়াল. Display intentionally excludes sensitive fields.
+\n## লগইন ডেমো সতর্কতা\n- নাগরিক প্রবেশ: পাসওয়ার্ড ছাড়া।\n- Admin demo password: admin123 (প্রকাশের আগে বদলাতে হবে)।\n- Member account list LocalStorage-এর accounts অংশে যুক্ত করতে হবে; এই demo login production security নয়।\n- Production-এ Supabase Auth দিয়ে password hash/auth handling ও role-based RLS লাগবে।\n
